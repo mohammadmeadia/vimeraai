@@ -1,17 +1,1 @@
-# VimeraAI  Project Specifications
 
-This repository contains the official technical and functional specifications
-for the VimeraAI platform
-
-The project is a multi-mode AI video generation SaaS platform including:
-- Authentication system
-- Roles & permissions
-- Subscription-based access
-- Multi-provider video generation abstraction
-- Smart preview system
-- Admin analytics & logs
-
-This repository does NOT contain source code
-It is used as a reference for developers working on the project
-
-Project owner: VimeraAI
